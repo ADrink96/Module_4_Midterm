@@ -263,47 +263,11 @@ A comprehensive usability survey is included in `USABILITY-SURVEY.md` covering:
 
 **To use:** Convert to Google Form for easy distribution and response collection.
 
----
-
-## 🎯 Assignment Submission
-
-### **What to Submit:**
-1. **Shareable Link** - GitHub Pages or Netlify URL
-2. **Usability Survey** - Link to Google Form
-3. **This README** - Project documentation
-
-### **Grading Criteria Met:**
-- ✅ **Design (30 pts)** - Professional execution, branding, style guide
-- ✅ **Writing (30 pts)** - Error-free content, clear copy
-- ✅ **Objectives (30 pts)** - All requirements fulfilled
-- ✅ **Submission (10 pts)** - Shareable link provided
-
----
-
-## 👤 Contact
-
-**Student:** Aubrie Drinkwalter  
-**Course:** VISC202  
-**Semester:** Fall 2025
-
----
-
-## 📄 License
-
-This project was created as part of an academic assignment for VISC202. All design work and content are original unless otherwise noted. Placeholder images are from Unsplash (free to use).
-
----
-
-## 🙏 Acknowledgments
-
-- **Design Inspiration:** Modern e-commerce best practices
-- **Images:** Unsplash contributors
-- **Fonts:** Google Fonts (Montserrat, Playfair Display)
-- **Icons:** Custom SVG icons
-- **UX Principles:** Nielsen Norman Group's Usability Heuristics
 
 
-5. **Submit:** Provide shareable link to instructor
 
-**Your website is complete and ready to submit!** 🎉
+
+
+
+
 
