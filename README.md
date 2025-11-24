@@ -284,7 +284,6 @@ A comprehensive usability survey is included in `USABILITY-SURVEY.md` covering:
 
 **Student:** Aubrie Drinkwalter  
 **Course:** VISC202  
-**Instructor:** [Your Instructor Name]  
 **Semester:** Fall 2025
 
 ---
@@ -303,20 +302,7 @@ This project was created as part of an academic assignment for VISC202. All desi
 - **Icons:** Custom SVG icons
 - **UX Principles:** Nielsen Norman Group's Usability Heuristics
 
----
 
-**Last Updated:** November 24, 2025  
-**Version:** 1.0  
-**Status:** ✅ Complete and Ready for Submission
-
----
-
-## 🚀 Quick Start Guide
-
-1. **View locally:** Open `index.html` in your browser
-2. **Test all pages:** Navigate through entire site
-3. **Check mobile:** Resize browser or use mobile device
-4. **Host online:** Upload to GitHub Pages
 5. **Submit:** Provide shareable link to instructor
 
 **Your website is complete and ready to submit!** 🎉
